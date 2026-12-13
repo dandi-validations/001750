@@ -1,0 +1,64 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:14:05,587 [    INFO] Validating 35 files
+2026-12-13 06:14:20,338 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:20,368 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:20,376 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:20,383 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:22,090 [    INFO] [1/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-6hfvu1_icephys.nwb: OK
+2026-12-13 06:14:22,301 [    INFO] [2/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-406lwf_icephys.nwb: OK
+2026-12-13 06:14:22,428 [    INFO] [3/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-17h3xyf_icephys.nwb: OK
+2026-12-13 06:14:22,559 [    INFO] [4/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-xjy9zs_icephys.nwb: OK
+2026-12-13 06:14:23,054 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:23,362 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:25,697 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:27,287 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:14:27,588 [    INFO] [5/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-5ueuaq_icephys.nwb: OK
+2026-12-13 06:14:28,249 [    INFO] [6/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-182f7kb_icephys.nwb: OK
+2026-12-13 06:14:31,983 [    INFO] [7/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-gk29ja_icephys.nwb: OK
+2026-12-13 06:14:32,193 [    INFO] [8/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-k6mepx_icephys.nwb: OK
+2026-12-13 06:14:33,142 [    INFO] [9/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-1dtq5gg_icephys.nwb: OK
+2026-12-13 06:14:36,319 [    INFO] [10/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-14kgrex_icephys.nwb: OK
+2026-12-13 06:14:40,515 [    INFO] [11/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1vqgzg9_icephys.nwb: OK
+2026-12-13 06:14:41,125 [    INFO] [12/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-12n6bj2_icephys.nwb: OK
+2026-12-13 06:14:41,531 [    INFO] [13/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-18grn52_icephys.nwb: OK
+2026-12-13 06:14:41,776 [    INFO] [14/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-10rlo0z_icephys.nwb: OK
+2026-12-13 06:14:48,361 [    INFO] [15/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-w5maeh_icephys.nwb: OK
+2026-12-13 06:14:50,190 [    INFO] [16/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-xcpo2b_icephys.nwb: OK
+2026-12-13 06:14:52,400 [    INFO] [17/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1pjbu7s_icephys.nwb: OK
+2026-12-13 06:14:53,115 [    INFO] [18/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1na2n9x_icephys.nwb: OK
+2026-12-13 06:14:57,196 [    INFO] [19/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-r9kq44_icephys.nwb: OK
+2026-12-13 06:15:00,555 [    INFO] [20/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1hdj9io_icephys.nwb: OK
+2026-12-13 06:15:13,930 [    INFO] [21/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-1mpyhuf_icephys.nwb: OK
+2026-12-13 06:15:18,393 [    INFO] [22/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1hd5igg_icephys.nwb: OK
+2026-12-13 06:15:18,889 [    INFO] [23/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-93pwgg_icephys.nwb: OK
+2026-12-13 06:15:19,427 [    INFO] [24/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-1tbfvx1_icephys.nwb: OK
+2026-12-13 06:15:19,430 [    INFO] [25/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-14nb7lg_icephys.nwb: OK
+2026-12-13 06:15:23,431 [    INFO] [26/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-o5c1ca_icephys.nwb: OK
+2026-12-13 06:15:24,609 [    INFO] [27/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1w64zn_icephys.nwb: OK
+2026-12-13 06:15:25,892 [    INFO] [28/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-155xyap_icephys.nwb: OK
+2026-12-13 06:15:33,566 [    INFO] [29/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-jbicqk_icephys.nwb: OK
+2026-12-13 06:15:37,025 [    INFO] [30/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-1hze3nr_icephys.nwb: OK
+2026-12-13 06:15:41,880 [    INFO] [31/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-tq58al_icephys.nwb: OK
+2026-12-13 06:15:47,159 [    INFO] [32/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1m86n5_icephys.nwb: OK
+2026-12-13 06:15:47,612 [    INFO] [33/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-1d8cqve_icephys.nwb: OK
+2026-12-13 06:15:48,572 [    INFO] [34/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206HS_obj-1fus1iv_icephys.nwb: OK
+2026-12-13 06:15:48,893 [    INFO] [35/35] sub-Mfa-221206/sub-Mfa-221206_ses-sess-221206AS_obj-yhmune_icephys.nwb: OK
+2026-12-13 06:15:50,022 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 35
+By severity:
+  INFO: 35
+By validator:
+  dandi: 35
+By standard:
+  DANDI-LAYOUT: 35
+2026-12-13 06:15:50,022 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.14.03Z-4098.log
+2026-12-13 06:15:50,744 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.15.50Z-13491.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
